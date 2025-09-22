@@ -1,0 +1,7 @@
+huggingface-hub[cli]
+fire
+pillow
+torch
+safetensors
+numpy
+transformers
